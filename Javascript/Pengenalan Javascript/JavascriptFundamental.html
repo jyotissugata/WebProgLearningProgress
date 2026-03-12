@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-8"><img src="image/1psrc15-logo_05201d05201d000000.png" 
+                class="img-responsive" alt=""></div>
+        </div>
+        <p class="bg-primary" id="demo1"></p>
+        <p class="bg-primary" id="demo2"></p>
+        <p class="bg-primary" id="demo3"></p>
+        <p class="bg-primary" id="demo4"></p>
+        <p class="bg-primary" id="demo5"></p>
+        <p class="bg-primary" id="demo6"></p>
+        <p class="bg-primary" id="demo7"></p>
+        <p class="bg-primary" id="demo8"></p>
+        <p class="bg-primary" id="demo9"></p>
+        <p class="bg-primary" id="demo10"></p>
+        <p class="bg-primary" id="demo11"></p>
+    </div>
+    <script>
+        var x = 10;
+        var qty = 5;
+
+        var total_belanja = 245700;
+        document.getElementById("demo1").innerHTML = total_belanja;
+
+        var mobil = 'Toyota';
+        var tect = "Belajar dihari jum'at";
+        var text2 = '<a href="https://www.dumetschool.com">Ini adalah link</a>';
+        document.getElementById("demo2").innerHTML = text2;
+
+        var qty = (6 < 5) ? "Benar" : "Salah";
+        var pecahan = 3.14;
+        var status = true;
+        var elemen = document.getElementById("demo3");
+        elemen.innerText = qty;
+
+        var elemen2 = document.getElementById("demo4");
+        var total = (10 + 10) * 4 / 2;
+        elemen2.innerHTML = total;
+
+        var angka = 10;
+        var a = "DUMET ";
+        var B = 'School';
+        document.getElementById("demo5").innerHTML = a + B + " " + typeof(angka);
+
+        var elemen3 = document.getElementById("demo6");
+        var angka = prompt("Masukkan Angka: ");
+        if (angka % 2 == 0){
+            elemen3.innerHTML = "Angka " + angka + " adalah genap";
+        } else if (angka % 2 == 1){
+            elemen3.innerHTML = "Angka " + angka + " adalah ganjil";
+        } else {
+            elemen3.innerHTML = "Inputan bukan angka";
+        }
+
+        var elemen4 = document.getElementById("demo7");
+        var angka1 = 5;
+        if (angka1 === "5"){
+            elemen4.innerHTML = "Sama";
+        } else {
+            elemen4.innerHTML = "Tidak Sama";
+        }
+
+        var elemen5 = document.getElementById("demo8");
+        var user = "admin";
+        var password = "admin";
+        if (user == "admin"){
+            elemen5.innerHTML = "anda berhasil login";
+        } else {
+            alert("anda gagal login");
+        }
+
+        var elemen6 = document.getElementById("demo9");
+        var nilaiAwal = 1;
+        while (nilaiAwal <= 5) {
+            elemen6.innerHTML += "Perulangan ke " + nilaiAwal + "<br>";
+            nilaiAwal++;
+        }
+
+        var elemen7 = document.getElementById("demo10");
+        for (var i = 1; i <= 5; i++){
+            elemen7.innerHTML += "Perulangan ke " + i + "<br>";
+        }
+
+
+    </script>
+</body>
+</html>

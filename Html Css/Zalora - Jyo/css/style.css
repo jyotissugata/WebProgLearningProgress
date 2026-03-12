@@ -1,0 +1,108 @@
+*{margin: 0; padding: 0;}
+body {background: blue; font-family: arial;}
+
+.container{width: 100%; margin: auto; }
+
+.header{ 
+    width: 900px; 
+    padding: 10px; 
+    background: greenyellow;  
+    justify-content: center;
+    margin: auto; 
+}
+
+div.header img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+div.header h2{
+    text-align: center;
+    margin: 10px 0;
+}
+
+.content{
+    width: 900px; 
+    height: auto; 
+    display: flex;
+    background: white;
+    margin: auto; 
+    padding: 10px; 
+}
+
+th.pilihanProduk{
+    text-align: center;
+    padding: 10px;
+    border: 0px white;
+   
+}
+
+img.pilihanProduk{
+    width: 200px;
+}
+
+th.pilihanProduk a{
+    text-decoration: none;
+    color: red;
+}
+
+th.pilihanProduk a h3:hover{
+    text-decoration: none;
+    color: green;
+}
+
+div.container table.tableProduk tr th.pilihanProduk a:hover{
+    display: block; 
+    background: #d6d8db; 
+    color: black;
+}
+
+div.productImage{
+    padding-right: 20px;
+}
+
+h4{
+    font-size: xx-large;
+    padding-bottom: 15px;
+}
+
+h5{
+    font-size: large;
+    color: red;
+    padding-bottom: 5px;
+}
+
+h6{
+    font-size: medium;
+    padding-bottom: 5px;
+}
+
+p{
+    line-height: 1.5;
+}
+
+input[type="submit"]{
+    width: 240px; 
+    height: 60px;
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid red; 
+    background:red; 
+    font-weight: bold; 
+    font-size: 20px; 
+    margin: 20px 0; 
+    color: #f5faf9;
+}
+
+.footer{ 
+    width: 900px; 
+    background: greenyellow; 
+    padding: 10px; 
+    color: #fff; 
+    text-align: center; 
+    border-radius: 5px;
+    margin: auto; 
+}
+
+

@@ -1,0 +1,43 @@
+*{margin: 0; padding: 0;}
+body {background: #dbdde0;}
+
+.header {width: 900px; margin: auto; padding: 20px; background: #f4d5ba;}
+
+/* .article {width: 900px; margin: auto; padding: 20px; background: #daeabe; overflow: hidden; text-align: justify;}
+.article .kolom1 {float: left; width: 400px;}
+.article .kolom1 img {float: left; margin-right: 10px; width:150px;}
+.article .kolom2 {float: right; width: 400px;} */
+
+.article {width: 900px; margin: auto; padding: 20px; background: #daeabe; display: flex; text-align: justify;}
+.article .kolom1 {background: red; padding: 10px;}
+.article .kolom1 img {float: left; margin-right: 10px; width: 400px;}
+.article .kolom2 {background: yellow; padding: 10px;}
+.article .kolom3 {background: green; padding: 10px;}
+
+.footer {width: 900px; margin: auto; padding: 20px; background: #79989e;}
+
+/* 
+kalau pakai div.article maka hanya yang punya tag div saja yang kena, h1 dan lainnya tidak kena  
+syarat membuat multi kolom dari sisi css: 
+1. selector induk baris row, wajib terdapat property display dengan nilai flex. (fungsinya adalah untuk mengubah sifat elemen / tag html yang semula defaultnya block/ 100% menjadi inline / elastis berdasarkan lebar yang diterapkan)
+
+*/
+
+div.article div.row{
+    border: 2px solid red;
+}
+
+div.article div.row div.kotak1{
+    border: 2px solid blue;
+    width: 33%;
+}
+
+div.article div.row div.kotak2{
+    border: 2px solid blue;
+    width: 33%;
+}
+
+div.article div.row div.kotak3{
+    border: 2px solid blue;
+    width: 33%;
+}

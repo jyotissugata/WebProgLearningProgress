@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-8"><img src="image/1psrc15-logo_05201d05201d000000.png" class="img-responsive" alt=""></div>
+        </div>
+        <h3>Belajar [Javascript]
+        <small><u>dasar Fundamental</u></small></h3>
+        <p class="bg-info" id="demo1"></p>
+        <p id="demo2"></p>
+    </div>
+    <script>
+        /*
+        1.memilih elemen berdasarkan id 
+        2.menulis kontent atau text 
+        */
+        document.getElementById("demo1").innerText = "Paket Kursus Javascript"
+        document.getElementById("demo2").innerHTML = "<mark>di Dumet School</mark>";
+            
+        document.write("Halo <strong>dunia</strong>. Javascript");
+        console.log("Text dari console")
+
+        document.getElementById("output").innerText = "Menyenangkan";
+        
+        // Popup Box: alert, prompt dan confirm
+        alert("Halo Dunia")
+        prompt("Masukkan Nama: ")
+        alert( prompt("Masukkan Nama: "))
+        confirm("Anda Yakin? ")
+        alert( confirm("Anda Yakin? "))
+    </script>
+</body>
+</html>

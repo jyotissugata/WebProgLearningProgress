@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Table</title>
+    <style type="text/css">
+        *{margin: 0; padding: 0;}
+
+        body {font-family: arial;}
+
+        .container {width: 500px; background: #24303c; margin: auto; padding: 20px; margin-top: 20px;}
+
+        h3{background: #1ab189; padding: 10px; margin-bottom: 5px; color: #f5f1f9;}
+
+        table {width: 500px; color: #949697;}
+
+        input[type="text"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+        input[type="email"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+        input[type="password"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+
+        select {width: 112px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+    
+        .syarat {margin-top: 10px;}
+        .syarat a {color: #2a4e99;}
+
+        input[type="submit"]{width: 480px; padding: 10px; border-radius: 5px; border: 1px solid green; background: #1ab189; font-weight: bold; font-size: 20px; margin: 10px 0; color: #f5faf9;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>FORM REGISTRASI</h3>
+        <form method="">
+            <table border="1">
+                <tr>
+                    <td>Nama Depan</td>
+                    <td>:</td>
+                    <td><input type="text" name="" placeholder="Nama Depan..."></td>
+                </tr>
+                <tr>
+                    <td>Nama Belakang</td>
+                    <td>:</td>
+                    <td><input type="text" name="" placeholder="Nama Belakang..."></td>
+                </tr>
+                <tr>
+                    <td>Alamat Email</td>
+                    <td>:</td>
+                    <td><input type="text" name="" placeholder="Email Anda..."></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td>:</td>
+                    <td><input type="text" name="" placeholder="Password Anda..."></td>
+                </tr>
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td>:</td>
+                    <td>
+                        <select>
+                            <option>- Tgl -</option>
+                            <option>1</option>
+                            <option>2</option>
+                        </select>
+                        <select>
+                            <option>- Bulan -</option>
+                            <option>Januari</option>
+                            <option>Febuari</option>
+                        </select>
+                        <select>
+                            <option>- Tahun -</option>
+                            <option>1990</option>
+                            <option>1991</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="jenkel"> Pria
+                        <input type="radio" name="jenkel"> Wanita
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3">
+                        <p>
+                            <input type="checkbox" name=""> Syarat dan Ketentuan yang berlaku <a href="">dumetschool.com</a>
+                        </p>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3">
+                        <input type="submit" name="" value = "Simpan">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

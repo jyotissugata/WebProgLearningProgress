@@ -1,0 +1,44 @@
+/* h1{
+    background-color: red;
+    color: white;
+    padding: 20px;
+    text-align: center;
+} */
+/* p {color: red;} */
+/* #contoh {color: green;}
+.paragraph {color: purple;} */
+
+*{margin: 0; padding: 0;}
+
+body{background: #b4d4e8;}
+
+.header{background: #ffffff; width: 800px; margin: auto; padding: 20px;}
+.header h1{font-size: 35px;}
+
+.menu{background: #b5b7b7; width: 800px; margin: auto; padding: 20px;}
+.menu a {margin-right: 30px; color: #a04130; font-weight: bold; text-decoration: none;}
+.menu a :hover {color: #ffffff; text-decoration: underline;}
+
+.article{background: #ffffff; width: 800px; margin: auto; padding: 20px;} 
+.article h2{background: #b4d4e8; padding: 10px; margin-bottom: 10px}
+.article img {float: left; margin-right: 10px; width:150px;}
+.article p{font-size: 18px; margin-bottom: 10px; text-align: justify;}
+
+.footer {background: #b5b7b7; width: 800px; margin: auto; padding: 20px;}
+.footer p {text-align: center;}
+
+/* class untuk css, id untuk yang lain */
+
+/* mengacu pada tag yang namanya div yang didalamnya memiliki attribute class dengan nilai header */
+div.header{
+    
+}
+div.menu{
+
+}
+div.article{
+
+}
+div.footer{
+    
+}

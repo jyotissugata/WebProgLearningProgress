@@ -1,0 +1,175 @@
+*{margin: 0; padding: 0;}
+body {background: #f6f5f2; font-family: arial;}
+
+.body{width: 1200px; margin: auto;}
+
+.header{background: #114c74; padding: 10px;}
+
+.header .container{
+    width: 980px;
+    display: flex;
+    margin: auto;
+}
+
+.header .container .headerTitle{
+    width: 50%;
+    text-align: left;
+    line-height: 80px;
+    float: left;
+    color: #d6d8db;
+}
+
+.menu{ flex-grow: 8; }
+.menu ul {list-style: none; float: right; display: flex;}
+.menu ul li {line-height: 80px; width: 150px; text-align: center; margin: auto;}
+.menu ul li a{display: block; text-decoration: none; color: #abc2d0; font-weight: bold;}
+.menu ul li a:hover{display: block; background: #d6d8db; color: #ffffff;}
+.menu ul li:first-child a{border-radius: 5px 0 0 5px;}
+.menu ul li:last-child a{border-radius: 0 5px 5px 0;}
+
+h1.text1{
+    font-size: 40px;
+}
+
+div.front{
+    background : #2980b9;
+    height: 600px;
+}
+
+div.front div.logo{
+    padding: 80px;
+}
+
+div.front div.displaytitle{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    color: #d6d8db;
+}
+
+h2{
+    font-size: 40px;
+    padding: 20px;
+}
+
+h3{
+    font-size: 30px;
+    padding: 10px;
+}
+
+th.imgPortfolio{
+    padding: 10px;
+    border: 0px white;
+}
+
+img.pilihanPortfolio{
+    width: 100%;
+}
+
+div.about{
+    background :#2980b9;
+    color: white;
+}
+
+div.title{
+    text-align: center;
+    font-size: 30px;
+    padding: 30px;
+}
+
+div.about{
+    padding: 20px;
+}
+
+div.about div.aboutText{
+    display: flex;
+    width: 70%;
+    margin: auto;
+}
+
+div.about div.aboutText div.column1{
+    width: 50%;
+    padding: 20px;
+}
+
+div.about div.download{
+    width: 100%;
+    display: flex;
+}
+
+div.about div.download a{
+    width: 150px; 
+    padding: 15px; 
+    border-radius: 5px; 
+    border: 2px solid #d6d8db; 
+    background: #2980b9; 
+    font-size: 15px; 
+    text-align: center;
+    color: #f5faf9;
+    margin: auto;
+    text-decoration: none;
+}
+
+div.contactMe div.input{
+    width: 50%;
+    margin: auto;
+}
+
+div.contactMe div.input div.textInput input{
+    width: 600px; 
+    padding: 10px; 
+    margin: 10px 0;
+}
+
+div.contactMe div.input input[type="submit"]{
+    width: 100px; 
+    padding: 15px; 
+    border-radius: 5px; 
+    border: 1px solid blue; 
+    background: #2980b9; 
+    font-size: 15px; 
+    margin: 10px 0; 
+    color: #f5faf9;
+}
+
+div.extraInfo{
+    display: flex;
+    text-align: center;
+    background-color: #07a5cf;
+}
+
+div.extraInfo div.extraInfoColumn{
+    width:30%;
+    padding: 20px;
+}
+
+h4{
+    padding: 10px;
+}
+
+.body .front .logo{
+    width: 200px;
+    margin: auto;
+}
+
+.social{
+    background: #2980b9;
+    text-align: center;
+}
+
+
+.footer{
+    background: #114c74;
+    text-align: center;
+    padding: 30px 0;
+    color: #a4cad5;
+}
+
+.footer span{
+    color: #fff;
+}
+
+input[type=text]{
+    border: 0;
+    border-bottom: 1px solid black;
+}

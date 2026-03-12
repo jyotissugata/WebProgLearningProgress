@@ -1,0 +1,70 @@
+*{margin: 0; padding: 0;}
+
+body {font-family: arial; }
+
+.body {width: 980px; }
+
+div.header{
+    width: 500px;
+    margin: auto;
+}
+
+div.header div.logo img{
+    display: block;
+    margin: auto;
+    height: 120px;
+}
+
+.container {width: 500px; margin: auto; padding: 20px;}
+
+div.container {
+    text-align: right;
+}
+
+h3{background: #1ab189; padding: 10px; margin-bottom: 5px; color: #f5f1f9;}
+
+h1{
+    font-size: 14px;
+}
+
+table {width: 500px; color: #949697;}
+
+td.input{
+    width: 350px;
+    text-align: justify;
+}
+
+input[type="text"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+input[type="email"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+input[type="password"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+
+select {width: 112px; padding: 10px; border-radius: 5px; border: 1px solid black; margin: 10px 0;}
+
+select.date{
+    width: 40px;
+    padding: 10px; 
+}
+
+select.month{
+    width: 165px;
+    padding: 10px; 
+}
+
+select.year{
+    width: 120px;
+    padding: 10px; 
+}
+
+select.gender{
+    width: 325px;
+    padding: 10px; 
+}
+
+.syarat {margin-top: 10px;}
+.syarat a {color: #2a4e99;}
+
+input[type="submit"]{width: 325px; padding: 10px; border-radius: 5px; border: 1px solid green; background: #1ab189; font-weight: bold; font-size: 20px; margin: 10px 0; color: #f5faf9;}
+
+td.separator{
+    padding: 5px;
+}

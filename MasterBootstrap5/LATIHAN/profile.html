@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/custome.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <script src="fontawesome/js/all.min.js"></script>
+</head>
+<body class="bg-body">
+    <header class="bg-dark">
+        <div class="list-group list-group-horizontal justify-content-between p-2">
+            <p class="text-white fw-bolder fs-3 m-2">Administrator</p>
+            <div class="col-6 m-2">
+                <a href="" class="btn btn-dark fw-bold" >Portal Berita</a>
+                <a href="" class="btn btn-dark fw-bold" >Informasi Akademik</a>
+                <a href="" class="btn btn-dark fw-bold" >Kegiatan Acara</a>
+                <a href="" class="btn btn-dark fw-bold" >Profile Saya</a>
+            </div>
+        </div>
+    </header>
+    <article class="bg-secondary-subtle col-24 p-2">
+        <div class="row"> 
+            <div class="col-3">
+                <img src="images/users.png" alt="" class="img-fluid" >
+                <table class="table">
+                    <tbody>
+                        <tr>
+                            <td>Nama :</td>
+                            <td>Brian Abraham</td>
+                        </tr>
+                        <tr>
+                            <td>Email :</td>
+                            <td>brian@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <td>Telp :</td>
+                            <td>085718881793</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="col">
+                <div class="bg-warning-subtle">
+                    <h1 class="fs-3 text-center p-2">Update Profile</h1>
+                </div>
+                <form action="" class="p-4">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="namaLengkap" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="namaLengkap" > 
+                        </div>
+                        <div class="col-md-6">
+                            <label for="nomorTelpon" class="form-label">Nomor Telpon</label>
+                            <input type="text" class="form-control" id="nomorTelpon"> 
+                        </div>
+                        <div class="col-12">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="text" class="form-control" id="email">
+                        </div>
+                        <div class="col-md-4">
+                            <label for="jurusan" class="form-label">Jurusan</label>
+                            <select id="jurusan" class="form-select">
+                                <option selected>Pilih Jurusan</option>
+                                <option>...</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="semester" class="form-label">Semester</label>
+                            <select id="semester" class="form-select">
+                                <option selected>Pilih Semester</option>
+                                <option>...</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="kelas" class="form-label">Kelas</label>
+                            <select id="kelas" class="form-select">
+                                <option selected>Pilih Kelas</option>
+                                <option>...</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="addressLengkap" class="form-label">Address Lengkap</label>
+                            <input type="text" class="form-control" id="addressLengkap">
+                        </div>
+                        <div class="col-12">
+                            <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="gridCheck">
+                            <label class="form-check-label" for="gridCheck">
+                                Saya telah menyetujui segala persyaratan yang ada.
+                            </label>
+                            </div>
+                        </div>
+                        <div class="col-12 d-grid">
+                            <button type="submit" class="btn btn-primary">Update Profile</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </article>
+    <footer class="bg-dark container-fluid bg-headfoot">
+        <p class="text-center text-white p-4">Copyright &copy; 2021. Powered by Dumet School</p>
+    </footer>
+</body>
+</html>

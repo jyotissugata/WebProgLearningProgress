@@ -1,0 +1,18 @@
+*{margin: 0; padding: 0;}
+
+body{ background-image: url(../images/pattern.png); }
+
+.header{width: 800px; margin: auto; padding: 20px; font-size: 20px; }
+.header h1{font-size: 35px; color: #a04130; font-style:normal;}
+
+.menu{width: 800px; margin: auto; padding: 20px;}
+.menu a {margin-right: 30px; color: #a04130; font-weight: bold; text-decoration: none;}
+.menu a :hover {color: #ffffff; text-decoration: underline;}
+
+.article{width: 800px; margin: auto; padding: 20px;} 
+.article h2{padding: 10px; margin-bottom: 10px}
+.article img {float: right; margin-left: 20px; width:400px;}
+.article p{font-size: 18px; margin-bottom: 10px; text-align: left;}
+
+.footer { width: 800px; margin: auto; padding: 20px;}
+.footer p {text-align: center;}

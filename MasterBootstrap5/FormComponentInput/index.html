@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form & Komponen</title>
+    <!-- Syarat instal Bootstrap dengan metode offline
+    1. Download file master bootstrap versi 5.3
+    2. Extract File master yg sudah di download
+    3. Salin kedalam direktori folder project nya
+    4. buat file index.html & file custome.css
+    5. hubungkan 3 file seperti dibawah ini:
+        hubungkan file css bootstrap 5 dengan nama bootstrap.min.css yg ada didalam folder css dgn tag link 
+        hubungkan file custome.css yg ada didalam folder css dgn tag link
+        hubungkan file bootstrap.bundle.min.js yg ada didalam folder master js dgn tag script -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/custome.css">
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-dark">
+    <div class="container">
+        <div class="row">
+        <!-- Offset adalah class bootstrap yg dapat digunakan apabila ingin membuat space kosong kiri dan kanan dari sisa penggunaan jumlah kolom maksimal 12 -->
+        <!-- 12 6 6/2 = 3 --> 
+        <div class="col-12 col-md-6 offset-md-3 rounded bg-light my-4">
+            <form action="" class="p-4">
+                <h4 class="bg-warning text-white text-center fw-bold py-2 mb-3">Pendaftaran Siswa Baru</h4>
+                <div class="mb-2">
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <label class="form-label">Nama Depan</label>
+                            <input type="text" class="form-control" placeholder="nama depan"> 
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <label class="form-label">Nama Belakang</label>
+                            <input type="text" class="form-control" placeholder="nama belakang"> 
+                        </div>
+                    </div>
+                </div>
+                <div class="input-group mb-3">
+                    <label class="form-label input-group">Email</label>
+                    <input type="email" class="form-control" placeholder="yourmail@mail.com"> 
+                    <span class="input-group-text">@mail.com</span> 
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label input-group">Jenis Kelamin</label>
+                    <div class="form-check ms-4">
+                        <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1"> 
+                        <label class="form-check-label" for="flexRadioDefault1">
+                        Pria
+                        </label> 
+                    </div>
+                    <div class="form-check ms-4">
+                        <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2"> 
+                        <label class="form-check-label" for="flexRadioDefault2">
+                        Wanita 
+                        </label>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label input-group">Jurusan</label>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>-- Pilih --</option>
+                        <option value="Teknik Komputer">Teknik Komputer</option> 
+                        <option value="Desain Grafis">Desain Grafis</option>
+                        <option value="Sistem Informasi">Sistem Informasi</option> 
+                    </select>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Alamat</label>
+                    <textarea rows="5" class="form-control"></textarea>
+                </div>
+                <div class="mb-3">
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success" type="button">Simpan</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
