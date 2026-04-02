@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+
+	<nav class="form-group" id="parent">
+		<a href="#" class="btn btn-sm btn-default">PHP</a>
+		<a href="#" class="btn btn-sm btn-info">Javascript</a>
+		<a href="#" class="btn btn-sm btn-danger">Golang</a>
+	</nav>
+
+	<span>You chose <strong id="view"></strong></span>
+
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Membuat function jika salah satu tombol tersebut di klik maka akan menampilkan isi dari text tombol tersebut ke dalam element span view
+   - Jangan menggunakan innerHTML
+
+// TULIS KODENYA DIBAWAH INI */
+
+var a = document.querySelectorAll("parent").children;
+
+for (var i = a; i >= 0; i--) {
+
+}
+
+var links = document.querySelectorAll("#parent a");
+for (var j = 0; j < links.length; j++) {
+	links[j].addEventListener("click", function(e) {
+		e.preventDefault();
+		document.getElementById("view").textContent = this.textContent;
+	});
+}
+
+</script>

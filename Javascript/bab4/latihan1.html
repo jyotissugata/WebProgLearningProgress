@@ -1,0 +1,37 @@
+<!-- Membuat function untuk menghitung ipSemester yg nilainya sudah ditentukan.
+var ipSemester = [2.90, 3.10, 3.25, 2.88, 3.04]
+
+Rumus: total keseluruhan nilai / jumlah nilai array
+
+lalu tampilkan kedalam console log:
+pastikan dibelakang koma 2 angka saja.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 4 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+
+	<script>
+		// Tulis disini
+		var ipSemester = [2.90, 3.10, 3.25, 2.88, 3.04]
+		var total = 0;
+		for (var i = 0; i < ipSemester.length; i++) {
+			total += ipSemester[i];
+		}
+		var ip = total / ipSemester.length;
+		console.log(ip.toFixed(2));
+	</script>
+</body>
+</html>

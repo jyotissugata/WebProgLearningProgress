@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+	<div></div>
+	<div class="progress form-group" style="height: 20px">
+	<div class="progress-bar bg-warning" id="progressBar" style="width: 0%"></div>
+	</div>
+	<div id="message">Masih Loading...</div> 
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Menjalankan progress bar secara otomatis. progress-bar akan bertambah 10 terus menerus sampai progress-barnya mencapai 100%
+   - Lalu di cek pada saat progress-bar mencapai 50% maka progress-bar berubah menjadi warna biru dan bila progress-bar mencapai 100% 
+	 progress-bar berubah menjadi warna hijau dan menampilkan pesan kecil kedalam element HTMLnya
+
+	 note: pastikan memilih elemennya sesuai dengan struktur yg ada. */
+
+// TULIS KODENYA DIBAWAH INI */
+
+const progressBar = document.getElementById('progressBar');
+const message = document.getElementById('message');
+let progress = 0;
+
+const interval = setInterval(function() {
+	progress += 10;
+	progressBar.style.width = progress + '%';
+	
+	if (progress === 50) {
+		progressBar.className = 'progress-bar bg-info';
+	}
+	
+	if (progress === 100) {
+		progressBar.className = 'progress-bar bg-success';
+		message.textContent = 'Progress selesai! 100%';
+		clearInterval(interval);
+	}
+}, 500);
+
+</script>

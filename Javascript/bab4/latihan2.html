@@ -1,0 +1,44 @@
+<!-- Menampilkan semua nilai array satu persatu.
+berikut ini adalah contoh arraynya: 
+
+
+var badge = ['primary', 'secondary', 'info', 
+'warning', 'danger', 'light', 'dark', 'success']
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 4 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var badge = ['primary', 'secondary', 'info', 
+'warning', 'danger', 'light', 'dark', 'success']
+		var count = 0;
+		var elemen = document.getElementById("demo");		
+		const intervalId = setInterval(() => {
+			elemen.innerHTML += `<span class="badge badge-${badge[count]}">${badge[count]}</span>`;
+			count++;
+			if (count >= badge.length) {
+				clearInterval(intervalId); // Stop the interval when all badges are displayed
+			}
+		}, 1000); // Repeats every 1 second
+	</script>
+</body>
+</html>

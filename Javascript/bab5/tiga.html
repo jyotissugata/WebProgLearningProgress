@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+	<select id="colorSelect">
+	<option value="light">Light</option>
+	<option value="danger">Danger</option>
+	<option value="success">Success</option>
+	<option value="primary">Primary</option>
+	<option value="warning">Warning</option>
+	<option value="info">Info</option>
+	<option value="secondary">Secondary</option>	
+	<option value="dark">Dark</option>
+	</select>
+	<p id="alertBox" class="alert" style="margin-top: 20px; display: none;">Ini adalah alert</p>
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Pada saat select option dipilih. maka otomatis mengaktifkan sebuah class bootstrap yakni 'alert' ke dalam tag <p> yg ada didalam dokument htmlnya tentu warnanya 
+     alertnya sesuai yg dipilih 
+
+     note: pastikan memilih elemennya sesuai dengan struktur yg ada. */
+
+// TULIS KODENYA DIBAWAH INI */
+
+const colorSelect = document.getElementById('colorSelect');
+const alertBox = document.getElementById('alertBox');
+
+colorSelect.onchange = function() {
+	const selectedColor = colorSelect.value;
+	
+	alertBox.className = 'alert';
+	alertBox.classList.add('alert-' + selectedColor);
+	alertBox.style.display = 'block';
+};
+
+</script>

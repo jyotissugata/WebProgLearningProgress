@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-8"><img src="image/1psrc15-logo_05201d05201d000000.png" 
+                class="img-responsive" alt=""></div>
+        </div>
+        <p class="bg-primary" id="demo1"></p>
+        <p class="bg-primary" id="demo2"></p>
+        <p class="bg-primary" id="demo3"></p>
+        <p class="bg-primary" id="demo4"></p>
+        <p class="bg-primary" id="demo5"></p>
+        <p class="bg-primary" id="demo6"></p>
+        <p class="bg-primary" id="demo7"></p>
+        <p class="bg-primary" id="demo8"></p>
+        <p class="bg-primary" id="demo9"></p>
+        <p class="bg-primary" id="demo10"></p>
+        <p class="bg-primary" id="demo11"></p>
+    </div>
+    <script>
+        var elemen = document.getElementById("demo1");
+        var buah = ["Mangga", 70, "Durian"];
+        buah[1] = "Rambutan";
+        var text = "Memilih Buah " + buah[1];
+        elemen.innerHTML = text;
+
+        var elemen2 = document.getElementById("demo2");
+        var blogs = new Array();
+        blogs['title'] = "JavaScript";
+        blogs['content'] = "Materi JavaScript Fundamental";
+        elemen2.innerHTML = "\<li><strong>"+ blogs.title + "</strong></li>\<p>" + blogs.content + "</p>";
+
+        var elemen3 = document.getElementById("demo3");
+        var buah = ["Mangga", "Rambutan", "Durian"];
+        var sayuran = ["Bayam", "Kangkung"];
+        var angka = [1, 3, 4];
+        var hasil = buah.concat(sayuran, angka);
+        elemen3.innerHTML = hasil.join(" - ");
+
+        var elemen4 = document.getElementById("demo4");
+        buah.pop();
+        buah.push("Jambu");
+        buah.shift();
+        buah.unshift("Jeruk");
+        elemen4.innerHTML = buah;
+
+        var elemen5 = document.getElementById("demo5");
+        var materi = ["Nodejs", "jQuery", "Angular", "Vue", "React"];
+        for (var i = 0; i < materi.length; i++) {
+            elemen5.innerHTML += "<li>" + materi[i] + "</li>";
+        }
+        materi.forEach(function(item, index) {
+            console.log(index + " : " + item);
+        });
+
+        var elemen6 = document.getElementById("demo6");
+        var category = new Array("html", "css", "php");
+        var post = [];
+        post["title"] = "apa itu multidimensi array";
+        post.content = "array didalam array";
+        post.tag = category;
+        var lesson = [
+            ["Javascript", 80], 
+            ["jquery", 70]
+        ];
+        elemen6.innerHTML = "<li>" + post["tag"][2] + "</li>";
+
+        var elemen7 = document.getElementById("demo7");
+        var x = 5;
+        elemen7.innerHTML = Math.floor(Math.random() * x) + 2;
+
+        var elemen8 = document.getElementById("demo8");
+        var text = "Belajar JavaScript Fundamental dumetschool";
+        // string.split(separator, limit)
+        var hasil = text.split(" ", 3);
+        elemen8.innerHTML = hasil.length;
+    </script>
+</body>
+</html>

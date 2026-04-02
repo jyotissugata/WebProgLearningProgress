@@ -1,0 +1,57 @@
+<!-- Membuat Operator Aritmatika
+dari dua bilangan yakni 10 dan 18
+
+Operasinya tergantung dari nilai inputan promptnya
+bisa berupa operator ( + - * / ).
+
+Gunakan HTML yg sudah disediakan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 2 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var a = 10;
+		var b = 18;
+		var pesan = prompt("Pilih Operatornya: (+, -, /, *, %) ")
+		var c = 0;
+		switch (pesan) {
+			case '+':
+				// Code to execute if expression === '+'
+				c = a + b;
+				break;
+			case '-':
+				// Code to execute if expression === '-'
+				c = a - b;
+				break;
+			case '/':
+				// Code to execute if expression === '/'
+				c = a / b;
+				break;
+			case '*':
+				// Code to execute if expression === '*'
+				c = a * b;
+				break;
+			default:
+				// Code to execute if none of the cases match
+				c = "Operator tidak valid";
+		}
+		console.log("Total: " + c);
+	</script>
+</body>
+</html>

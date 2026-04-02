@@ -1,0 +1,40 @@
+<!-- Membuat validasi sederhana
+Rule:
+- inputan tidak boleh kosong 
+- digit 'no_telpon' max 12 karakter 
+
+Gunakan HTML yg sudah disediakan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 2 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var pesan = prompt("Register NO. Telp Anda?")
+		if (pesan == "" || pesan == null) {
+			alert("No Telp tidak boleh kosong");
+		} else if (pesan.length < 12) {
+			alert("Minimal 12 karakter");
+		} else if (pesan.length > 12) {
+			alert("Maksimal 12 karakter");
+		} else {
+			alert("Success NO. Telp anda telah terdaftar." + pesan);
+		}
+	</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+		li {cursor: pointer}
+		.display {display: flex}
+		.list-group-item {padding: 5px; border-radius: 0 !important}
+		.hidden {display: none !important}
+	</style>
+</head>
+
+<body>
+	<h4 class="text-center mb-3"><strong>Flash Sale Awal Tahun</strong></h4>
+	<ul id="views" class="list-group"></ul>
+
+	<div id="detail" class="hidden">
+	  <p>Produk yg dipilih - <strong> Baju Muslim Pria </strong></p>
+	  <button class="btn btn-primary btn-sm">Back to LIST</button>
+	</div>
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Tampilkan list Produk dan detail produknya pda object produk dibawah ini. berdasarkan produk yg dipilih.
+*/
+
+// TULIS KODENYA DIBAWAH INI */
+// Berikut ini ada object produknya:
+var produk = [
+  {title:'Baju Muslim Pria', hargaSatuan:'Rp.120000'},
+  {title:'Baju Muslim Wanita', hargaSatuan:'Rp.130000'},
+  {title:'Celana Levis Pria Panjang', hargaSatuan:'Rp.270000'},
+  {title:'Celana Levis Pria Pendek', hargaSatuan:'Rp.225000'},
+  {title:'Celana Levis Wanita Panjang', hargaSatuan:'Rp.310000'},
+  {title:'Celana Levis Wanita Pendek', hargaSatuan:'Rp.175000'},
+  {title:'Sweater Hoodie Pria & Wanita', hargaSatuan:'Rp.250000'},
+  {title:'Jaket Cutton Pria', hargaSatuan:'Rp.120000'},
+  {title:'Jilbab Motif', hargaSatuan:'Rp.75000'},
+  {title:'Jilbab Polos', hargaSatuan:'Rp.45000'},
+  {title:'Baju Distro Premium', hargaSatuan:'Rp.140000'},
+  {title:'Baju Kemeja Pria Pendek', hargaSatuan:'Rp.215000'},
+  {title:'Baju Kemeja Wanita Pendek', hargaSatuan:'Rp.222000'},
+  {title:'Baju Kemeja Pria Panjang', hargaSatuan:'Rp.185000'},
+  {title:'Baju Kemeja Wanita Panjang', hargaSatuan:'Rp.195000'},
+]
+
+var detail = document.getElementById("detail");
+var listView = document.getElementById("views");
+
+produk.forEach(function(item, index) {
+  var li = document.createElement("li");
+  li.innerHTML = (index + 1) + " - " + item.title;
+  li.className = "list-group-item";
+  li.dataset.index = index;
+  
+  li.onclick = function() {
+    updateDetail(index);
+  };
+  
+  listView.appendChild(li);
+});
+
+function updateDetail(index) {
+  var selectedProduct = produk[index];
+  detail.innerHTML = `
+    <p>Produk yg dipilih - <strong>${selectedProduct.title}</strong></p>
+    <button class="btn btn-primary btn-sm" onclick="backToList()">Back to LIST</button>
+  `;
+  // Hide list, show detail
+  listView.classList.add("hidden");
+  detail.classList.remove("hidden");
+}
+
+function backToList() {
+  // Show list, hide detail
+  listView.classList.remove("hidden");
+  detail.classList.add("hidden");
+}
+
+</script>

@@ -1,0 +1,45 @@
+<!-- faktorial: Pelajaran matematika.
+
+MEMBUAT sebuah fungsi faktorial: 
+yakni ketika saya masukkan angka 5 kedalam sebuah fungsi faktorial()
+maka dia akan menghitung seperti ini
+5*4*3*2*1 = 120
+
+Begitu saya masukkan 10:
+Maka teman teman bisa tebak hasil jumlah dari faktorial 10? -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 4 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+
+	<script>
+		// Tulis disini
+		function faktorial(n) {
+			if (n === 0 || n === 1) {
+				return 1;
+			} else {
+				return n * faktorial(n - 1);
+			}
+		}
+		let input = prompt("");
+		const value = input.match(/\((\d+)\)/);
+		if (input.includes("faktorial") && value) {
+			console.log(faktorial(parseInt(value[1])));
+		}
+		
+	</script>
+</body>
+</html>

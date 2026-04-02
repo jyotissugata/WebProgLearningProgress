@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-8"><img src="image/1psrc15-logo_05201d05201d000000.png" 
+                class="img-responsive" alt=""></div>
+        </div>
+        <p class="bg-primary" id="demo1"></p>
+        <p class="bg-primary" id="demo2"></p>
+        <p class="bg-primary" id="demo3"></p>
+        <p class="bg-primary" id="demo4"></p>
+        <p class="bg-primary" id="demo5"></p>
+        <p class="bg-primary" id="demo6"></p>
+        <p class="bg-primary" id="demo7"></p>
+        <p class="bg-primary" id="demo8"></p>
+        <p class="bg-primary" id="demo9"></p>
+        <input type="text" placeholder="Nama..." id="input">
+        <mark id="demo"></mark>
+        <p class="bg-primary" id="demo10"></p>
+        <p class="bg-primary" id="demo11"></p>
+    </div>
+    <script>
+        var elemen = document.getElementById("demo1");
+        function getText() {
+            elemen.innerHTML = "Dumet School";
+        }
+        getText();
+
+        var elemen2 = document.getElementById("demo2");
+        function getText2(param) {
+            var text = " terbaik dan nomor satu";
+            elemen2.innerHTML = param + text;
+        }
+        getText2("Dumet School");
+
+        var elemen3 = document.getElementById("demo3");
+        function getCount(x, y = 2){
+            var total = x + 2;
+            return total;
+        }
+        elemen3.innerHTML = getCount(5);
+
+        var elemen4 = document.getElementById("demo4");
+        var number = function(num) {
+            elemen4.innerHTML = num.join(", ");
+        }
+        var num = [1, 2, 3];
+        number(num);
+
+        var text = "Javascript";
+        function getName() {
+            text = "jQuery";
+        }
+        getName();
+        document.getElementById("demo5").innerHTML = text;  
+
+        var pecahan = 3.33334;
+        var angka1 = 10;
+        var angka2 = 100;
+        var elemen6 = document.getElementById("demo6");
+        elemen6.innerHTML = angka1.toString() + angka2 + pecahan;
+
+        var elemen7 = document.getElementById("demo7");
+        elemen7.innerHTML = Math.floor(pecahan);
+
+        var elemen8 = document.getElementById("demo8");
+        text = "Javascript";
+        var hasil = text.replace("Java", "Ecma");
+        elemen8.innerHTML = hasil;
+
+        text = "Duta Media Teknologi";
+        angka = "10.2";
+        hasil = text.substr(5, 5);
+        var elemen9 = document.getElementById("demo9");
+        elemen9.innerHTML = parseFloat(angka) + 10;
+
+        var input = document.getElementById("input");
+        var result = document.getElementById("demo10");
+        var title = document.getElementById("demo11");
+        function viewText(){
+            result.innerHTML = "Pagi Juara"
+        }
+        input.onkeyup = function() {
+            title.innerHTML = input.value;
+        }
+        title.addEventListener("click", viewText);
+    </script>
+</body>
+</html>

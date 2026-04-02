@@ -1,0 +1,44 @@
+<!-- 
+Buat variabel dengan tipe data string 
+
+Isinya 'Satu kalimat' tapi diurai menjadi per-Kata yg 
+dipisahkan dengan spasi
+lalu tampilkan satu persatu
+kedalam element HTML
+
+var text = "#Selamat Pagi Juara" -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 4 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var text = "#Selamat Pagi Juara";
+		const myArray = text.split(" ");
+		var elemen = document.getElementById("demo");	
+		var count = 0;
+		const intervalId = setInterval(() => {
+			elemen.innerHTML = `${myArray[count]}`;
+			count++;
+			if (count >= myArray.length) {
+				clearInterval(intervalId); // Stop the interval when all badges are displayed
+			}
+		}, 1000); // Repeats every 1 second
+	</script>
+</body>
+</html>

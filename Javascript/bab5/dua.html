@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+	
+	<mark class="display-1" id="text">1</mark>
+	<button id="btn1" >+</button>
+	<button id="btn2" >-</button>
+
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Membuat sistem 'counter' yakni penambahan satu dan pengurangan satu dengan menambahkan event onclick pada masing-masing element button diatas.
+*/
+// TULIS KODENYA DIBAWAH INI */
+
+let counter = 1;
+const displayText = document.getElementById('text');
+const btn1 = document.getElementById('btn1');
+const btn2 = document.getElementById('btn2');
+
+btn1.onclick = function() {
+	counter++;
+	displayText.textContent = counter;
+};
+
+btn2.onclick = function() {
+	counter--;
+	displayText.textContent = counter;
+};
+
+</script>

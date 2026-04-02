@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+	<div class="form-group">
+	<input type="text" placeholder="Search for names.." id="input" >
+	</div>
+
+	<ul id="demo">
+		<li>HTML</li>
+		<li>Express</li>
+		<li>CSS</li>
+		<li>PHP</li>
+		<li>MySQL</li>
+		<li>jQuery</li>
+		<li>NodeJS</li>
+		<li>Angular</li>
+	</ul>
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   Mengetikkan sesuatu didalam inputan pencarian dan ambil nilainya, hilangkan elemen HTML yg tidak sesuai 
+   dengan keyword pencariannya.
+
+   Note: pastikan memilih elemennya sesuai dengan struktur yg ada.
+
+// TULIS KODENYA DIBAWAH INI */
+
+const input = document.getElementById('input');
+const listItems = document.querySelectorAll('#demo li');
+
+input.onkeyup = function() {
+	const searchValue = input.value.toLowerCase();
+	
+	listItems.forEach(function(item) {
+		const itemText = item.textContent.toLowerCase();
+		
+		if (itemText.includes(searchValue)) {
+			item.style.display = 'block';
+		} else {
+			item.style.display = 'none';
+		}
+	});
+};
+
+</script>

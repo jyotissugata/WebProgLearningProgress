@@ -1,0 +1,48 @@
+<!-- Melakukan perulangan while yg nilai awalnya mulai dari 1
+
+Dengan menampilkan alert dengan tulisan 
+cetak bilangan 1, bilangan 2, bilangan 3 ... 
+
+tentu proses perulangan akan terjadi
+ketika kita menekan tombol OK pada dialog confirmnya
+
+perulangan itu akan berhenti ketika
+kita menekan tombol cancel pada dialog confirmnya
+
+dan pada akhirnya kita akan tampilkan 
+semua hasil perulangan didalam console browser
+
+Gunakan HTML yg sudah disediakan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 2 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var pesan = confirm("Apakah ingin melakukan perulangan?");
+		var count = 0;
+		while (pesan){
+			count++;
+			alert("Cetak Bilangan " + count);
+			console.log("Bilangan " + count);
+			pesan = confirm("Mau melakukannya lagi?");
+		}
+		
+	</script>
+</body>
+</html>

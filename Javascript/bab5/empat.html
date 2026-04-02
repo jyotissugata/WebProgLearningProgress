@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+
+<body>
+	<h3>Javascript.</h3>
+	<button data-color="#34ace0" class="btn btn-default btn-sm">Summer Sky</button>
+	<button data-color="#aaa69d" class="btn btn-default btn-sm">Hot Stone</button>
+	<button data-color="#f3a683" class="btn btn-default btn-sm">Creamy Peach</button>
+	<button data-color="#c44569" class="btn btn-default btn-sm">Deep Rose</button>
+</body>
+</html>
+ 
+<script>
+/* STUDI KASUS :
+   - Memberikan Event Onclick ketika di klik salah satu buttonnya maka warna background body akan berubah sesuai dengan warna yg di klik.
+     note: pastikan memilih elemennya sesuai dengan struktur yg ada. */
+
+// TULIS KODENYA DIBAWAH INI */
+
+const buttons = document.querySelectorAll('button');
+
+buttons.forEach(function(button) {
+	button.onclick = function() {
+		const color = button.getAttribute('data-color');
+		document.body.style.backgroundColor = color;
+	};
+});
+
+</script>

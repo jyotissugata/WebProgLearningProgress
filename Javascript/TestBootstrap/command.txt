@@ -1,0 +1,4 @@
+npm --version
+mkdir bootstrap-5.3.8
+cd .\bootstrap-5.3.8\
+npm install bootstrap@5.3.8

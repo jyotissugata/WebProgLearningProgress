@@ -1,0 +1,42 @@
+<!-- Memfilter mana bilangan ganjil mana bilangan genap
+dari hasil nilai array berikut
+[2, 9, 10, 3, 7, 1]
+
+Pastikan kita siapkan array kosong.
+Untuk array ganjil dan genapnya -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 3 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		var array = [2, 9, 10, 3, 7, 1];
+		var genap = [];
+		var ganjil = [];
+		array.forEach(element => {
+			if (element % 2 == 0) {
+				genap.push(element);
+			} else {
+				ganjil.push(element);
+			}
+		});
+		console.log(ganjil);
+		console.log(genap);
+	</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- Buat sebuah array sebagai berikut
+var colors = ['salmon', 'lightgreen', '#ccc', 'aqua']
+
+Lalu tampilkan ke daftar list document HTML
+dan berikan warna background sesuai dengan isi array colorsnya
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 3 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<ul id="list"></ul>
+
+	<script>
+		// Tulis disini
+		var colors = ['salmon', 'lightgreen', '#ccc', 'aqua']
+		colors.forEach(element => {
+			var li = document.createElement('li');
+			li.textContent = element;
+			li.style.backgroundColor = element;
+			document.getElementById('list').appendChild(li);
+		});
+	</script>
+</body>
+</html>

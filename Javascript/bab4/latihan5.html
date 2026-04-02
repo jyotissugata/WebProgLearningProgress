@@ -1,0 +1,56 @@
+<!-- MEMBUAT sebuah fungsi untuk memfilter nilai dari sebuah array.
+Rule:
+
+1. Siapkan array angka, dan string
+var huruf = ['Doremi', 'Faso', 'Lasido']
+var angka = [4, 6, 1]
+
+2. Jika parameter yg di masukkan adalah array string
+maka yg akan dilakukan oleh fungsi tersebut adalah
+'MENGGABUNGKAN' string satu dengan string lainnya
+
+Sedangkan bila parameter yg dimasukkan 
+adalah array angka maka yg akan dilakukan oleh fungsi tersebut adalah
+'MENJUMLAHKAN' nilai satu dengan nilai dua sesuai dengan isi arraynya.
+
+3. Tampilkan kedalam console.log -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 4 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+
+	<script>
+		// Tulis disini
+		var huruf = ['Doremi', 'Faso', 'Lasido']
+		var angka = [4, 6, 1]
+		function filter_data(arr) {
+			if (typeof arr[0] === 'string') {
+				return arr.join('');
+			} else if (typeof arr[0] === 'number') {
+				return arr.reduce((a, b) => a + b, 0);
+			} else {
+				return null;
+			}
+		}
+		let input = prompt("");
+		if (input === "huruf") {
+			console.log(filter_data(huruf));
+		} else if (input === "angka") {
+			console.log(filter_data(angka));
+		}
+	</script>
+</body>
+</html>

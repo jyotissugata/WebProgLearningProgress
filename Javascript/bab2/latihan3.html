@@ -1,0 +1,42 @@
+<!-- Mencari angka terbesar dari nilai berikut 4, 8, 2
+
+Jangan menggunakan metode dari javascript
+tapi menggunakan "If Else Statement"
+
+Untuk mengecek mana bilangan yg terbesar dari 
+nilai yg telah ditentukan.
+
+Gunakan HTML yg sudah disediakan
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Javascript.</title>
+	<style>
+		body {
+			font-family: sans-serif;
+			margin: 10%
+		}
+	</style>
+</head>
+<body>
+	
+	<h3>Bab 2 - Javascript.</h3>
+	<p id="p1">Dasar pemrograman untuk pemula.</p>
+	<div id="demo"></div>
+
+	<script>
+		// Tulis disini
+		console.log("Nilai terbesar dari 4, 8, 2");
+		var angka = [4, 8, 2];
+		var terbesar = angka[0];
+		for (var i = 1; i < angka.length; i++) {
+			if (angka[i] > terbesar) {
+				terbesar = angka[i];
+			}
+		}
+		console.log("adalah " + terbesar);
+	</script>
+</body>
+</html>
